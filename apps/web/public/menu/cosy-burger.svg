@@ -1,0 +1,8 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="24" fill="#FFEDD5"/>
+  <path d="M80 114C80 80 108 58 160 58C212 58 240 80 240 114H80Z" fill="#FB923C"/>
+  <rect x="78" y="114" width="164" height="24" rx="12" fill="#22C55E"/>
+  <rect x="74" y="132" width="172" height="26" rx="13" fill="#B45309"/>
+  <path d="M84 160H236C232 178 215 192 160 192C105 192 88 178 84 160Z" fill="#F59E0B"/>
+  <text x="22" y="34" fill="#7C2D12" font-family="Arial" font-size="18" font-weight="700">Cosy Burger</text>
+</svg>

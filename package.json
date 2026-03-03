@@ -1,0 +1,20 @@
+{
+  "name": "ghost-kitchen-commander",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm run dev --workspace apps/api",
+    "dev:web": "npm run dev --workspace apps/web",
+    "build": "npm run build --workspace @gkc/shared --workspace apps/api --workspace apps/web",
+    "lint": "npm run lint --workspace @gkc/shared --workspace apps/api --workspace apps/web",
+    "typecheck": "npm run typecheck --workspace @gkc/shared --workspace apps/api --workspace apps/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

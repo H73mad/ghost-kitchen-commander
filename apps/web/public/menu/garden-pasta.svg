@@ -1,0 +1,10 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="24" fill="#DCFCE7"/>
+  <ellipse cx="160" cy="114" rx="88" ry="64" fill="#BBF7D0"/>
+  <path d="M92 114C118 86 202 86 228 114" stroke="#84CC16" stroke-width="8" stroke-linecap="round"/>
+  <path d="M92 130C118 102 202 102 228 130" stroke="#84CC16" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="100" r="6" fill="#16A34A"/>
+  <circle cx="176" cy="136" r="6" fill="#16A34A"/>
+  <circle cx="194" cy="104" r="6" fill="#16A34A"/>
+  <text x="22" y="34" fill="#14532D" font-family="Arial" font-size="18" font-weight="700">Garden Pasta</text>
+</svg>

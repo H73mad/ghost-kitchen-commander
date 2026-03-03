@@ -1,0 +1,12 @@
+node_modules
+.env
+.env.*
+!.env.example
+.next
+.vercel
+dist
+coverage
+.DS_Store
+npm-debug.log*
+*.tsbuildinfo
+tmp_*.html

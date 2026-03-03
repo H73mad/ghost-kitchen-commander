@@ -1,0 +1,10 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="24" fill="#FEE2E2"/>
+  <circle cx="160" cy="110" r="72" fill="#FCD34D"/>
+  <circle cx="160" cy="110" r="56" fill="#FB923C"/>
+  <circle cx="130" cy="92" r="8" fill="#B91C1C"/>
+  <circle cx="187" cy="127" r="8" fill="#B91C1C"/>
+  <circle cx="176" cy="84" r="8" fill="#B91C1C"/>
+  <circle cx="139" cy="131" r="8" fill="#B91C1C"/>
+  <text x="22" y="34" fill="#7F1D1D" font-family="Arial" font-size="18" font-weight="700">Sunrise Pizza</text>
+</svg>
